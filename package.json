@@ -1,0 +1,16 @@
+{
+  "name": "node-device-inspection",
+  "version": "1.0.0",
+  "description": "设备巡检 API：设备台账、巡检清单、计划轮次、执行结果与异常复核的纯后端服务",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
